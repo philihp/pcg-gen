@@ -42,7 +42,7 @@
     "fast-shuffle": "7.0.0",
     "husky": "9.1.7",
     "jest": "30.5.2",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "oxlint": "1.98.0",
     "prettier": "3.10.3",
     "typescript": "7.1.2"
